@@ -1,0 +1,45 @@
+name: Media.Events RSS News Radar
+
+on:
+  schedule:
+    # 15-minute polling, offset away from the top of the hour to reduce queue delays.
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: media-events-rss-radar
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    name: Collect dated RSS leads
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - name: Check out default branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Poll sources and update the unverified queue
+        run: python scripts/rss_radar.py
+
+      - name: Commit new leads when the queue changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news_candidates.json data/seen_items.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Media.Events news discovery queue"
+            git push
+          else
+            echo "No new RSS leads; queue unchanged."
+          fi
