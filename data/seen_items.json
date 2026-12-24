@@ -1,6 +1,261 @@
 {
   "schema_version": 1,
   "items": {
+    "86a7d3e3f84789bbcdcee52310c861619063f9b7d8ffa787fb2a6a2726c5ddd2": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T20:30:39Z"
+    },
+    "7c44e60729b1ad7830514453ab7674fd1c24b0f543b34ce99bb7afa3fdf47f81": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T20:24:59Z"
+    },
+    "af3340ff855f448231a53f1d245241f8b5e341a80a1cbc6e6511345a513ca55f": {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T20:24:23Z"
+    },
+    "7bb4da8efbe086ea263eb34576024e6550adba98fb6c5f35d6137c1fff0465c0": {
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T20:19:29Z"
+    },
+    "ebbd4b2eac8a5f3cddf0808d7526ebfcda6a391f2f4997e7c8b7c541302a41c3": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:52:23Z"
+    },
+    "db27a34b7d21fe4f4de884966140805d2265945fa505595c0649deb3cae979c2": {
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:39:49Z"
+    },
+    "7e060d402c8349dc9f6f4a4672c1856d8864737b7c85de843c490cfbda6c1e98": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:36:19Z"
+    },
+    "4f2ffb32ff7cb37ea07ee27c81b78b0c7b6539e6255bf98ceeac2c7d99c5e97d": {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:32:33Z"
+    },
+    "da5c270e8fc20686004346d5d050b45a25fda85cb27892ddca24b7cad62a7dc2": {
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:30:36Z"
+    },
+    "308e7476652dae99c1b249fd2e315451e63c87518a3fb0b904f4e960bf4c7e61": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:28:18Z"
+    },
+    "6f3f7641ba4a2fb2d94db090c7012699c03709ce8d0d0682ff696f1e74dc4ed0": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:17:56Z"
+    },
+    "fad42259d60e3f1efc34362d79b7cebaf2b46c993abadac44e61bd9c6e55d1a7": {
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T19:16:27Z"
+    },
+    "dcb903f9f5cb1f4fee160f97ea15fbaef7b26438c8955b22e36ff925fc16676c": {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:52:05Z"
+    },
+    "45a5a915f2ab514d4fc1278b3b76bcdbaf41e8ca19c56276982cd0305bb1bab6": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:51:14Z"
+    },
+    "b267616584bd51026387535e87c782d78f20d102a5f9dbe93b6cdc86e933ec8c": {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:47:00Z"
+    },
+    "90ad7ce6296d018226b4cb35a2b0355560b5d91354f519bb8ad45c3e56e2677c": {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck1CbVl2SVoydjVPc09WeGVUd080ZmVxUkJtT2F1b216R3QyczRCT1RobWotNFN4RFlGdVVzTTBaQV8tLURJbW82R2pia1BkcTNDcmZDY01QMGpNZjQyOHI0YzI5dE5RckRiTnZKZm9oandCYkJabFNaS3l3dGlIeHYxVWJieU1MN0lWeWxteHItTjQ1U0xHQ1dISmpRVHBMWVdVaTh3RXU4U1oxRTlJOGx6d0VDRWNV?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:44:52Z"
+    },
+    "81b3c46525b6bf095a081a7ebeb061c589b49ae0a50fd8f437e5a4b6893be371": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:38:02Z"
+    },
+    "f645bd8aeec9274dafd93997109829aca632fc0a630e9bd5cd56575f3572d430": {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUXBRcDh3Um83RzRvckgzT01yek11VTZsa3RJTjFfcXg0MWl6ZnI1WTNMZ2RGTjUxMTZla3k0R3AtZlJYOVJlb0s0eVF5a1ZnOGsyajdvZmZPMk1NWHQzRkR5Tzlfd1VLb0NCd1Utd2VlMURKZE9yVGJHd0h6aXIzcHhZbEp3eUNJQmYzOWtKYjhHYzZLdzktTg?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:16:00Z"
+    },
+    "5a75359e69d34d2abf102c724196faf1dc828f71fd6379135237aa67035fd1dd": {
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:15:00Z"
+    },
+    "cb84cfdd28e45384d5d17fb6f068b4ce48b51df552e51b0c26d956dbe86fb85b": {
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:08:52Z"
+    },
+    "89232e17b0f81bbddf250199fb5d3ce3cec33366a53661e17287333bfd46a5ff": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T18:01:52Z"
+    },
+    "11bee92721dce8fdbe136edc5ad22692613c39b21eca264c4fb9428f9c4bcf03": {
+      "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:56:22Z"
+    },
+    "7ece429d3e81a47071c69306635212eb8cf1deb9ccd784a9680529a170e4d2c1": {
+      "url": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:53:39Z"
+    },
+    "264f1bc7ee3d15d5cf04362b9c771349f7aa399045bb5088f2febc55ed036123": {
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:40:07Z"
+    },
+    "9b2ec513364fd0e2c3002c1209ace8e4d1bb1e5fc185c2b3ea0b4541a5ec62d4": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:38:04Z"
+    },
+    "f623b7482818366ad24205a5b93eeca6ca46d3133fbd52a5b3259875040cc7b3": {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:36:00Z"
+    },
+    "8aecdcd7ef5f26c740f7bd390c32f04a4a6fad8222399199bec1ae4d4cc16b30": {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1docGdVS0pPU3VRamM0SFRWUmxVMzVMVTF2RG9QV2tSNUQ3aTN2NnQwSnJNRXNNSVoyLTRCOEFaSEdmSjdzbDZoRElxRVlBdjIxVlpwVlc0ZWxvbDNYLVNuMHN2LXc3MXU3SzZDamRGY19SYVhtNzlRV3QtdFZfaV95UTQxSkFwOExWOTNTWGRQclNLdzE5TGY0LTVmc1piZ2JnbGlZLWxqSXhSWDVvN0l3YWszSGh3VHc?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:33:21Z"
+    },
+    "3df4ce7ed14b571a3da625e9f7f27667e9768ce0999e8e5baf5dfa311226be8d": {
+      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:33:06Z"
+    },
+    "befa800908723606582a90f246c110e94e0d3b2929783ba49b37fff11ff147cd": {
+      "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:21:51Z"
+    },
+    "e97a53baee31a717020f5c89ecc4ef51584fbacab296c3ee5e3bddd8c561aef4": {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:18:00Z"
+    },
+    "74ed1a659a638b43ba1e2bde1c2df2072b908125a213122d3d3763e7d29e14ae": {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGd2b29xeHlmakdlTlJYNW5UQnBnZUo1ZEw1cmhDVG5UM2ctYVJVOVFKcl81QnBSelYwWDU3RGxlTkM3bzlDNjdPbkhvNGROWUpaUUJ0RGNkU1RLSXBwa0NVX0VldUlvUmN0d0FwOXdNb1pnc2pYOXlrVjVPOG9DUGVfLVZ4VjRkUGVLQ2JrQTZIV3lFc1dqcC1MZ0JqdFJmaHQtY1BkMmlMMnc2R1FXclZhRnE3S1BNMUE?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:07:35Z"
+    },
+    "ae2dbebc89d8574a0bcb37f9841bcfa96f23284b32377f5518c92a44a6e9029e": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:00:29Z"
+    },
+    "866830f762fcf4e6e4f0e302007b0e6c00964652c3abb0bfd649de3bbfd4187e": {
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T17:00:00Z"
+    },
+    "0d52ab5b90f9bf86fe9a11e0bb392e31c38b397677df15767ef8cd15b384e0dc": {
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T16:58:08Z"
+    },
+    "9fb3abc0173a649f9d37ee525d36e80bba28194e2980be40291749593ff0fb49": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T16:57:21Z"
+    },
+    "d694783340c5d328c69a3ae8a69d1596ffd4127b63de9ca8b9543f073eeecb72": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T16:36:17Z"
+    },
+    "b1224a5dba62c3ba5ef6b464d69f8a1aa73d6b1ccbdc3fe740c13eab9e6530c5": {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T16:25:39Z"
+    },
+    "56b374579c848159c3d00ccfc63b5d3d1ed41ff50dc9d32a42cd85dcd4c58936": {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUdxVjlXNHBqZ3hsWFJSV21WbW9pZVdJWGdyMTV1UVFGa3pxQkFnRGk5dklvZWZpWDdCZGNPSHNKSGJQNDRUSVg4UHhwQ3hWZHo0Nl9Wc0hFbTlwV0dJY0szWHNOblBJNHBDUzhHcXl5eWxVRWhHWG5HWmotSDBWVG1aN1BzdWVGRWRIblhPZDJLcHpqbEkxZVZ6QzQ3QXlsemZQQi0wRG1UT0t3N3ctQ0lkSC11SFpkUTdtand5dmN2SWJsbzZGMVg0SEhsLTlhbkF5dXB3?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T16:09:43Z"
+    },
+    "2ce6dbca6427be481c3c9811f8f11557b9cc3facb1c43a62843d95963ee3b320": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T16:04:11Z"
+    },
+    "6a3d47717bc9b88c763135f7a3198b961c1ddbe3a971fdc49416564a92bc984f": {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T15:55:10Z"
+    },
+    "419a0329de397c2a0e895bd9a152987d09591442b52d320cff5e81df5b376fee": {
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T15:31:12Z"
+    },
+    "33e0c0171d0bc6c9b8474420a4917e49d8e86959c09596ed359bf16b3c76598c": {
+      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T15:00:34Z"
+    },
+    "7d57686e18308dc2d1c033b30554ffc7f1ea5e3bc20df5201fec86cca1111148": {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTJ1Z1BxWVB5Yi1yLWtpMGkzb3RYVzBiY2xMdFJScEZFLTNwc3l4MnNiXzlJSHRiX1JudmRvZE1NTU1CLS1vOTVPMk9UQzluSEpUYnBqYlJSamFmQmF4N3RKSUxIUllIc2dLaDRNQUJMRXo5Y1YyU0VyZFlXMnJYUW5laVRTVmlrQnVkRE9MN0N5WUdIWVIwcm9zRldLNjQ4bVA1ODAxZjlWcnlTLXE5T1ZlWnVXSHM?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T12:35:07Z"
+    },
+    "5de6cff5c70ce0e6c8a5a76655c1e34b33296e90521d304c6771234f369150ec": {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T11:30:00Z"
+    },
+    "fd31c2216f46b4ee15b77af4db185e559e359b653450d0c0d74528c233c10603": {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEx5NFpjU3pCQ3RWM3lGQy1oMFltdVktVEdIcFk5MmE0S1hrSUtjWjB2ZEhweWFGTEd3TU54SU50Y1dLNDNLN0I5YmI2TzF6bTlmYTNzTVR6dEhTMUFzMHZBRFR1dHRGLVFaMXg1enMwNlhheXViY0JrV2lDTEZKQVlRcHFaR3htaVluSkFB?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T06:48:00Z"
+    },
+    "bc289f88ca6b48642d17fa4094cb4b8801818feddb54bc6f9c77171498616104": {
+      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T06:27:38Z"
+    },
+    "72ac723b007399d1b94511cf1c5c4ab8f7361beed38887fb945bebd38246780b": {
+      "url": "https://www.bbc.co.uk/news/articles/c3177gj5471ro",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T06:04:42Z"
+    },
+    "f1c47856bf8d41da5a3724a46bb7cd3b6e6407ba1b01a21f4a8edc721cf7e0c2": {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnoyWkdGelp4RU9hQ1lHYlI4Wk41blQxZHI3R3hsVUl2OGxLUFFmQWVWeHVSMU14T0RHX1VjTHRhMndmelRUSGJ6bTVzRzVvR1dkT29BV0JKNG1kVVBqdG1SZFF5d0FqMlluTU1aTllZOFI2NEN0UWt2RFY0eHEybjRwcVlFWUtrM3NJRFg3WFBQYkh2eElWRmM5VVk?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T05:02:00Z"
+    },
+    "d8778fcd75f7e5bb8eb09c4c217c16cba89d3af30b74e8c82307ae5d9c21738b": {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQcHJNbTBJbk1yQnl6bUk3Sjc0N3JMaDdZVVluOUlsdkhXOEJYVFBJc2tEdm5laUc3LWdsa3U0ZTUwNjlFWFZtTGkyNDFwYnJMMHRJdHRUYkpMTTdialNhMkw0QW1Jd0FUenpabFdCSjczbTFFYXF1NkxyU3hVaDN6alFrcVIxMEFab21jeXJVXzBKVkIzX2hUa18zcGVwcm92Vl9wX3F3?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T04:43:00Z"
+    },
+    "f62f581f0038431cf16c7a3a8ae8d9621212495a2511463898b4bddcb8101c16": {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnBpTDc4V1lvT3ExcHQzYVljUjYyaGZVdjd6bFhrREZoVFkwRXhJVDhnYVdPZ3ozbERWMTVTYUJyTjd0cDFNRzk3UVVLV0syQmdtOXc5Slk3ZjF1c2txMHAtVHVpVXRZOVViMlNjX0ZnMFVmR1dnemRpUTlXSjYyQjBaRFhwQ0NSTGQyN2x2RXktZ1dkMGRrblZqdXd1a1FNQUgzZmZPd0JzbEE?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-24T02:13:00Z"
+    },
+    "2596fdacdfd52fd7621ce23a583fc9ed4703683428973c5bfa539645e1c2386c": {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXhJRFV5VnFiXzIyNzNqNlZKbEFoUUZyZXdSWEdRYzMyY3dxRXNlVWtVUkVPSHltTlVHUV9IQnRRWEVsOV9lNFNDUVNiWkJOLVlMWFZOaWd0TkszQVp0eWhPbVNBUVl6dFFHbFg5UGI5YTJrdXpseGxqemdTSmR6OTJFR0tsUkhDYXFHeg?oc=5",
+      "first_seen_at": "2026-12-24T20:44:05.315185Z",
+      "article_published_at": "2026-12-23T22:56:00Z"
+    },
     "b2561a20b2d073536b4cc41bc684043403817f8b00be2d11a69cad8d9a8f31c3": {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
       "first_seen_at": "2026-12-24T15:10:41.969121Z",
@@ -14745,261 +15000,6 @@
       "url": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
       "first_seen_at": "2026-12-13T06:39:50.879447Z",
       "article_published_at": "2026-12-13T04:11:27Z"
-    },
-    "f79f67223aa6c7ab80a9f453923aeb475d46dc09d083d52b4e60fd124f0c9006": {
-      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:46:04Z"
-    },
-    "a71d5afd4af1e3fe655c2ebf07731279009586895d532733da29e28a1f3d1352": {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhwTzB1X0JZWXNPOTFNWkNJbGt5ejBUem5NZ2pZaEpRS0NRR0VVcVZpdWFrcU9GYnl1WktvWmcxVVlEWU5oX3JzNkw3cHhvWjlYdUt5cjZ0R29hLUZGWldxcG5qYWtQZU9WeFoyd3V5YlF5RkdLUlVBeDdQSkpHeXVGaFlMSG9qalBmSTRjd25LRlRFbzIw?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:40:00Z"
-    },
-    "3317d6922e8e99825799f4b036a29b5a12bebc741b4370813761be8f0db2ef0e": {
-      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:25:20Z"
-    },
-    "8c1d8de43b12e4b0991165bbca8b38aa3465aa86ec826fd443478ca3182735e0": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:25:13Z"
-    },
-    "9ae4c58679faaa30e65b6b24c6829020ed3173040100cdad8ecc73ec5598f71e": {
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:16:52Z"
-    },
-    "1dce8f4f0f7232709a1d90c1de82ad5fd011d20bbf22bfdcafb0efba34bb31de": {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1Z5TzlBWW5SWEkzRVk1aWNhRHlYSXhCaEdlVGFFSjJWWU1VYVBCWTQ5SGtNVEQ5eUJXS2lmQVBNVFA2REtXeTBvQVdmcWlYbm90WF94cXhaSDE3Q2R3Wkd4ZnBKOTBNS1FWZzZyNmVMQjNJWmlwMWlXRnloVDJWUldpektBM3MwYzFFZXEtVFdnWEV5aThYaERR?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:14:00Z"
-    },
-    "e1167f0e9048620d364ed0a9cea47c04256b798c89ff044882fc607d879506bb": {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:10:58Z"
-    },
-    "27679e401c31973d4c12f1b1f4228e65c280afa2ebed4b2d9e40dab218890c6a": {
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2ZRWWtwVC0zTEFnWWtOTWJndXpPTjBQU3ppLUpYV24xc1Vja0V1RnBJYUJOd0tnN1NsQ0pjZzk4dWloblM2bnZub3k0RlJfVW0xRWhYejBCczM3bXFNRV9TMUVTenNQbUlPeEthdTZseWJiUTVMT00tTE9wamNNemozZWZTSlBNYXdqWFJlaDZXTEFVOUY5dUZNWXlhOGNmSk5kZFhoN0VBZGdDYnJMeWxKaEl2T1ZILXNv?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:08:09Z"
-    },
-    "cbc027993596f59b59ab9171afa195b29f0495e5de213f135a985e51264deb2a": {
-      "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:07:27Z"
-    },
-    "1b90054e5424f565274d380f3a0763a90d1ba430e202f64631e535bf0c1fbe31": {
-      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T03:02:46Z"
-    },
-    "e4d9ce3a05bd15934726d79ecaccc043ace3a6bc8cc8977058caa8c999818814": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:51:10Z"
-    },
-    "2a2acbbbdb2a016aaf6e93483a8185ff97100a8b296f7da65be3d3d4f37528a4": {
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:42:51Z"
-    },
-    "a88a7996192b885dc6682c9f9c0efb9b4b98852483e463c94b964c8c577a15a8": {
-      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:25:54Z"
-    },
-    "bc7b3980d80093d6bb07c0d7888cb1cda6deb94ae598365e066b72a9a0ec4470": {
-      "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:21:28Z"
-    },
-    "b4836554b16fb7bed0c7d6cbfe0690a93b99cc0e0e1dea2e5871d56f780b8ef5": {
-      "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:20:50Z"
-    },
-    "1da525516bebfdd3e0613f871561493d776752b3beac6907bdd938c721c959ce": {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0wxY1BnN093ZURtSGhqY2RKZEFMRVlyWFhmS3JOa3VJcXZLU3hTRE0tOXpPbnZERWNONnk0d01CLVVzaFpZYW5pN29PRE9Zczc1NTQ0a3VqOElpeWp4NGlDZi1VVDBHSkVKdFhiODBWcGN4TG1YTGFnRXItNklwbzV5MUt3RVduYlIxNkxnZnAyNlYxVi1zME4zZ3IzZ2RUUHc?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:20:00Z"
-    },
-    "038d7aa3edd086f91d835126a3d151b3614fb300ebafebc7a0bc033955aa5e9f": {
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:18:00Z"
-    },
-    "0092aa179ceb1556ba57e569ab43f802ae99e76bf6a91103fc02f183971c98eb": {
-      "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T02:15:58Z"
-    },
-    "f5db858013f48f9ad05527dbf4f936fb01d634fcad0d4f225ffedcf7b410ff68": {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXIxeVk1M1F5SDgzdFNNbVFZQTNzMnQ1REhERm91cDVNZlg1NU90NTVPTkJidGdUZEdxVDQtU3NybmdKVU42a0REMDZMbnVMSXhWQjNIZzF1ZjIwdDBwTkRjendPQTBrc2Z4UFFZUzFpa0VoUVg2R2dQMVV2WnJnRmhNWjMxYlg5U3o0UnJQd1NiMW9BamRQdHY5U19aTmVDWXVpMkdWbzUzYWd4MFlMVE1COEVPYU5VcllDRnJscHZmb214aEpV?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:58:28Z"
-    },
-    "58d54e79506fd2f45a71e3a4609b59ec8eafa24733815d73cba97e75d8882a49": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:44:50Z"
-    },
-    "4f83e6e1458dbe6dcbc3fbbfb1b75bf7b91b168e2be01cc31c45826cdea52b63": {
-      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:30:35Z"
-    },
-    "b1ff280f1c9d8a69d3101fa057ab8cda661162e8186a61bf225530385ad34c2d": {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHRKLTJUemx6T3hoZEVQdzhXZDN6Vl9HNURmV0R5UHpWc0lRTjllcHl1RTlSRGxDNHpGeXhsd2NOaWFNWU1SSG9HMWRodHRWakIzbE5jcHZPZGVnb2lsMW5UanlxeC1ZSlAtZWVOenN4OHgtdHB3Vlp6d1FSWTFyOTFvNWp6azFPSVZGSWpiWXFnY0RHSnhYXzNrYWZudE8wVUV4Z1BIODM1b0tZRHl4ZjdteGFkeGVfRVd2QTZkNHRaTVZt?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:27:14Z"
-    },
-    "c02835b42fff343ea82f75592059df2953fce6dcf0e2135e1570cba07b00b8ac": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:18:16Z"
-    },
-    "a767b0dbef2a4836d42d4ab5f602fc63364a64724bdc857267aaaa58e1df8124": {
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:17:25Z"
-    },
-    "d81f8ce178198846d2d40fa72fa15766272f01b6e44eead62bd469889365f8cd": {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:13:28Z"
-    },
-    "0d1a98b1cdddf47f3bf53816d6a7610939b36b27ac4728dfa58696706b3a715b": {
-      "url": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T01:08:30Z"
-    },
-    "7a08999259aae3258d49feae2818043c0a3ff35b814c9a61e986e4df0dcbc2b1": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/tommy-robinson-holds-christmas-rally-ahead-of-sentencing?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:58:50Z"
-    },
-    "c5b17362b0b8f9de104478b2c7efda31e0f2df28dde134875352be518b8c840c": {
-      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:33:20Z"
-    },
-    "a31d047d5c93fc20acc93ad100a695ece2baa03c9091cf27daa0453a5117986d": {
-      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:28:53Z"
-    },
-    "ca179be4d77c51f96d8dc02f294f70ffe964f39fa6a1cf747c45db15c0462a48": {
-      "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:28:39Z"
-    },
-    "c71ebe6cd64386fe446a8c80ceacab21feebc5e2fc583d458feb79f6b6343e91": {
-      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:27:57Z"
-    },
-    "f54855ddb53dff333c6c336c2d5ef99eeccc29e8531b487111811d81dda01798": {
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:13:23Z"
-    },
-    "39faa505884b945702fdd0fbe1c7280f4da32a1b49a5adb254940f251a97620b": {
-      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:10:35Z"
-    },
-    "73f279bff189b9dca71c1f48aa60c8987096cdf240aa8b8d8213224a1685890f": {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:08:32Z"
-    },
-    "b73c5dca85c9450deb516001af878b0e3cb8240ea402137cf43a23fb637ef8b0": {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:05:55Z"
-    },
-    "9f4b09fb9cb8e41cc7f501f6676c67fd75b1a5c1dd2705d7991beeb762d615bf": {
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:03:30Z"
-    },
-    "67b98d84d1523f75eff7c0006e85cb9834fce3dbeaea54b39e3bd889fba6f83f": {
-      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:02:27Z"
-    },
-    "40efd143bd0d6c1df5ca4b5d22b72b99c7683ad73310170805b24110988f2f14": {
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-13T00:00:00Z"
-    },
-    "8ad2d6e22ff35d0cfd394227058791dd594b0f91aeb57c66583b2c29dc8cdd6a": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T23:54:21Z"
-    },
-    "dc0e74e3ce0f11deb7624d850ae0c8ec6a3fcc451d0a69a5c39a7159606f65fc": {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T23:53:00Z"
-    },
-    "52ed1a0fbb5aaff8a0be10b8f2f80018926c8651e9f2d0f621971ebae3250f4b": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T23:35:36Z"
-    },
-    "aefbd694eadddab9d89de55087ae726034906b415c7a82cb0b5e91a4592e484d": {
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T23:25:19Z"
-    },
-    "987900269d091ccc88507a3e0dc9af8a6d587bcf201f69f635fa0b89c86c4018": {
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T22:59:55Z"
-    },
-    "0a26a13dfa46f42c01184d16ed719794f497c12cfc1d2ad01a18fa5d8243420b": {
-      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T22:55:58Z"
-    },
-    "92a81d9bebca2c57be64670a43bf9f92b9fcb411cfb9d1d89c25dce93e20d4f8": {
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T22:35:43Z"
-    },
-    "e5bd894f8a49523ea198ae7519c9ac69e87778f7c489b20a4ab243a0a6482555": {
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T22:33:45Z"
-    },
-    "70c69eeb46e67c3cae2f536af4e4c9f4e0b31f2a9c5af6d7e79c7f7a355cfe5f": {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObFhXZGlvanZxeUdBaE81SFltUTRrVGdQTGZlUXZyeHR3ekpHYUw5dWZqLW9HMm5zOWdKTHRKdncxM0RBMmJjNU51ZGtURG9GQUxMVXZ4b3kzTjdoYlVSQ2h4ekpmYzZ6clU0ZVFSeGF3bmlGbHRMMzBiRUdUVDA5UTdXMUpKSDBK?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T22:16:00Z"
-    },
-    "6eb39adbcd0b84c5e03ad42a6b009811ce5c3c2b6c385c76c96e7e534e6ec20d": {
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T21:41:21Z"
-    },
-    "7c1b972cbe359f115864a959586cd6526d0bcfb3851e10f7774b96f226da421e": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T21:38:38Z"
-    },
-    "afee66104abe0c92b18f09b324a08e85244c630231a951e2f49a14510722c9cc": {
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T21:35:21Z"
-    },
-    "6ae64624fe3810c73e934d486708fcd9108520787889b81260c026e86c3b0695": {
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5",
-      "first_seen_at": "2026-12-13T06:39:50.879447Z",
-      "article_published_at": "2026-12-12T21:33:32Z"
     }
   }
 }
